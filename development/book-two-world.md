@@ -26,6 +26,16 @@ Thirty years works best as the interval over which families change how and where
 
 ## Visual identity
 
+### Author direction after the first concept sheet
+
+The first study made the Virtualist district look like a desirable garden development. The author wants its physical austerity to hurt. Ponte's hollow core supplies the sense of looking up from a place daylight barely reaches. Picture repeated concrete bays, stained galleries, patched service pipes, and a lift that works. The lowest-cost flat has room for a bed, a desk, and a compact washroom. Prepared food is available downstairs. Space for a kitchen costs extra. Even in this cramped room, a modest connection buys a summer on the Pacific. The choice has real generosity in it. A viewer should understand why a resident values the link and still feel what was lost outside the door.
+
+The nostalgia is for ordinary public life within living memory. For a proposed frame 5 detail, give the Vegas fountain a broad rim rubbed smooth where visitors sat. Sand has collected against the line where their heels used to scuff the tile. The observatory can remain visible beyond it. In a wetter city, rain through a broken mall skylight feeds a sapling on the landing between two stopped escalators. The roots follow the leak. People traveling through such districts may face unfamiliar hazards or find new communities; their particulars remain open. A digital reconstruction might preserve a mural or an entire arcade long after physical upkeep ends. What a resident remembers about meeting someone there is a different kind of inheritance.
+
+Keep three distinct kinds of beauty in view. Virtualists can afford extraordinary experiences in a physically drab district. Pragmatists spend time and skill making both their connected lives and their physical neighborhoods worth inhabiting. Rural households may choose technologies they can maintain, with tools and knowledge passed between generations. A replacement gate pin filed by hand beside a solar pump is one possible detail. The extent of technology use varies by community and remains a story decision.
+
+**Pending pilot edits for review.** Frame 2's “a thousand kitchen windows” implies a private amenity the cheapest flats lack. Audition “The mill, the bakery, the same window a thousand times.” In frame 3, let a folded desk clear just enough space to open the washroom door; the bed can double as the place to connect. Preserve the warmth of the bakery in frame 1 and the sudden openness of the Pacific in frame 4. Those cuts carry the new direction within the existing minute.
+
 Cyberpunk inequality belongs inside the towers and private markets. Solarpunk imagery suits the deliberate cultivation of orchards, workshops, and shared infrastructure. The author's “naturepunk” image has another source of beauty altogether: the desert returns to an entertainment district because people have left. Virtual landscapes should be inviting enough for the audience to understand the choice to live there. *Altered Carbon* offers a point of comparison for wealthy access to extraordinary embodied experiences. Book II's distinctive image is a densely occupied tower overlooking a beautiful, nearly empty landscape on which every connected body still depends.
 
 ## Proposed thirty-second film treatment
