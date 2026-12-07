@@ -6,13 +6,15 @@
 
 Book II takes place on a future Earth where automation has made basic goods abundant. Over a generation, most people have moved to **clusters**. In everyday speech, a cluster is a place where housing, production, resource distribution, and services operate together. “Town” and “city” are the words people still use for the older settlements. Some of those places are thinning out, some are deserted, and some have found a way to carry on.
 
-The proposed vocabulary earns its place if the viewer can see the difference. Show flour traveling from a cluster mill to a bakery in the same complex. A skyline alone could belong to any city. A cluster concentrates the systems its residents depend on, including freight from beyond its boundaries. Farms and resource sites still have geography of their own.
+In the proposed layout, a cluster is a walkable district. Several residential buildings share a power station, water treatment and storage, workshops, food production, freight deliveries, and everyday services. A resident can collect bread, visit a clinic, or see a neighbor a few buildings away on foot. Farms and resource sites still supply the district from farther afield.
 
 ### What a cluster looks like from home
 
 The author's architectural references show several ways to make a shared interior feel as large as an urban square. The Ponte City images give a view straight up past many floors to open sky. The Noisy-le-Grand image shows a broad court enclosed by housing. The other views show how staggered homes, recessed balconies, and walkways across a light well can give individual doors an address within a building of enormous size.
 
-For this pilot, picture two long residential wings of unequal height curving around the mill and bakery. They step down toward the morning sun, leaving the court open at one end. Halfway up, a footbridge links two common landings. Someone fetching bread crosses that bridge, takes the lift down, and comes out under the bakery awning. Freight reaches the mill from the outer face of the building. From the kitchen window the family can see all the way down to the awning. This layout is a proposal for one cluster; other regions can build differently.
+For this pilot, one residential building has two stepped wings and an open court. A footbridge joins the landings above a bakery with a yellow awning. Look out through the open end and the bakery path continues across a planted square to the front doors of two other residential buildings. Each has a distinct roofline and its own court. All three draw water from the same storage tower. Grain deliveries reach the mill on the freight side of the square. This arrangement is one possible design for the audit.
+
+**Optional later concept — virtual presence.** Someone in one cluster could visit a relative in another through a live view of the relative's home. As the visitor leans around the kitchen doorway, the view could be rendered in real time from that new position. A spatial image of the visitor could give the host someone to turn toward. The form of that image, including a possible holographic representation, is open. The pilot's Pacific sequence illustrates sensory immersion; a live visit could have its own scene later.
 
 ## Bible summary
 
@@ -53,7 +55,7 @@ The narrator's mother is a proposed remembered detail. Her face and body never a
 | Frame and time | Image and idea | Narration | Sound and transition |
 |---|---|---|---|
 | 1 · 0–8 s | Dawn in an old town. From a worn bus shelter, look across a narrow street at a bakery. A little steam clouds its window. The shelter glass still bears the arc left by years of wiping condensation away to see the bus. Begin with a recognizable memory. | “Once, the smell of bread meant the first bus was due.” | A far-off engine and the rattle of a baking tray. Carry the rattle forward. |
-| 2 · 8–18 s | At court level, a short enclosed conveyor carries flour from the mill into the bakery under a faded yellow awning. Tilt from the awning up past the footbridge. Rows of recessed balconies curve away on either side, stepping down to a band of morning sky. A striped blind stirs above the bridge. | “Then we built the clusters. The mill, the bakery, the flats upstairs. A loaf barely had to travel.” | Conveyor rollers echo off the court walls. The blind taps twice. |
+| 2 · 8–18 s | Start on the flour conveyor entering the bakery under its yellow awning. Ease back beneath the footbridge until the court opens onto the square. Across it, two neighboring residential buildings stand in morning light, a shared water tower in the gap between their roofs. A striped blind taps overhead. | “Then we built the clusters. The mill, the bakery, the flats upstairs. A loaf barely had to travel.” | Conveyor rollers echo off the court walls. The blind taps twice. |
 | 3 · 18–24 s | Reverse the view from behind that striped blind. Through a modest flat's open window, the bridge crosses below us and the bakery awning is a small yellow patch several floors down. Shift focus to a neural earpiece on a folded cloth beside an empty reclining chair. The earpiece design is provisional. | “Rent was low. Even the smallest flat came with a connection.” | The same tap, now close. Introduce surf just before the cut. |
 | 4 · 24–32 s | Water slides across dark Pacific sand and fills two shallow footprints. Keep the camera at ankle height. The cut and the spoken memory locate us inside an experience available from that flat. Its beauty should make the move to the clusters understandable. | “My mother saw the Pacific that way. She could feel the water around her ankles.” | Let one wave run out naturally. |
 | 5 · 32–40 s | An old city street. Several shopfronts are shuttered. A single bus rounds the corner past an open grocer with fruit crates under its awning. Keep the windows reflective and the people offscreen. Someone can still go home this way. | “We still called the old places cities. In some, you could still catch a bus home.” | Tires on wet pavement. Leave a brief gap when the bus passes. |
@@ -63,7 +65,7 @@ The narrator's mother is a proposed remembered detail. Her face and body never a
 
 ## Questions for the audit
 
-1. From frames 1–3 alone, what would a first-time viewer say a cluster does? Which image would best clarify its control of production and resources?
+1. From frames 1–3 alone, can a first-time viewer tell where one residential building ends and how the wider cluster works? Does the shared water tower help the square read as one district?
 2. Does the Pacific memory communicate access to sensory immersion without implying every subsidized link offers every sensation? Is the unnamed narrator's family memory worth keeping?
 3. Can a viewer distinguish a declining city, an abandoned district, a cooperative suburb, and a working faith community? Does the last shot convey a freely chosen way of life?
 4. Read the lines aloud against the timecodes. Which shot needs more silence? If the release must run thirty seconds, identify one complete idea for the shorter cut and the frames it can lose.
