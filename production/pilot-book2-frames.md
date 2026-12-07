@@ -37,3 +37,25 @@ Compose each as one full-bleed 16:9 film still on inhabited Earth, a generation 
 **08b-farm-chapel.** In the same silver morning light, frame a small limewashed chapel across a barn-red gate with a recently replaced hinge. The approach shows the wear of many walks to the door. A working barn with a low photovoltaic array shares the yard. Keep the roof straight, the masonry repointed and the bell visible. Read the scene first as a familiar Sunday walk, then let the roof detail give away its date.
 
 The bus shelter, first Pacific, Vegas and dusk Pacific retain their [original frames](https://github.com/Calix17/Trilogy/blob/2bfc574/production/pilot-book2-frames.md). The Dubai terrace and New York ferry slip retain their [district-cut frames](https://github.com/Calix17/Trilogy/blob/a0c054f/production/pilot-book2-frames.md).
+
+## Picture inventory and palette review
+
+There are 13 pictures in the 75-second cut. The local gallery at `build/grok-palette-cut/palette-review.html` also includes the 10 distinct earlier alternatives and the two original four-panel concept sheets. The table records the colors visible in the current pictures. The suggested changes are for discussion.
+
+| Picture | Cue | Place | Colors on screen | Review |
+|---|---|---|---|---|
+| 01 | 1 | Old bus shelter and bakery | Blue-grey rain, black window frame, amber bread window | Keep the small patch of warmth. It gives the opening memory a specific address. |
+| 02 | 2a | Cluster residences and shared plant | Graphite concrete, cold white lamps, cobalt arrows, red beacons | Keep this as the public face of the future. Color tells a resident where to go. |
+| 03 | 2b | Cluster pickup floor | Polished steel, blue-white reflections, coral drawer, warm bread | Keep the connection to picture 02. Here the color points out what a resident can take home. |
+| 04 | 3 | Cluster flat at night | Plum quilt, violet reading light, blue court beyond the window | Keep the room. The resident has chosen a color of their own. |
+| 05 | 4 | Woman's remembered Pacific | Bottle-green wave, black pebbles, honey-colored light | Keep the color in the thin crest. At this height the viewer can almost feel the water. |
+| 06 | 5a | Wealthy Dubai high-rise | Bronze screens, dusky peach sky, deep teal pool | Keep the surrounding skyscrapers visible with the Burj Khalifa. Wealth buys a place above a living city. |
+| 07 | 5b | Wealthy Pacific estate | Ivory limestone, charcoal marble, pearl-grey sea | Keep the severe black-and-white impression and private steps. Wealth also buys an empty horizon. |
+| 08 | 6a | Retired New York ferry slip | Steel-grey sky and river, olive reeds, dark iron | First candidate for revision. The preceding estate has nearly the same bands of grey water and sky. Frame the ferry queue closer, through russet reeds and rusted railings, with the inhabited skyline beyond. |
+| 09 | 6b | Retired Vegas resort | Tawny stone, bronze mosaic, dusty blue sky | If it still recalls Dubai, let dry pink aggregate and the chalk ring left by the fountain fill more of the foreground. Keep the observatory legible. |
+| 10 | 7 | Pragmatist teaching room and orchard | Yellow-green leaves, cream tile, enamel-blue water gate | Keep the clear sunlight. Leaf shadows and the designed watercourse belong to someone who enjoys working here. |
+| 11 | 8a | Rural pump workshop | Chalk wall, silver handwheel, worn wood, indigo sleeve, red door | The tools carry the future. Let the wood and stitched cloth establish the farm's color. |
+| 12 | 8b | Farm chapel and solar barn | White limewash, slate roof, subdued grass, faded red gate | Give the gate, dark tilled rows and indigo cloth more room in the composition. The chapel and the solar barn should remain visible together. |
+| 13 | 9 | Pacific at dusk | Ink-blue swell, mauve sky, a narrow peach horizon | Keep the headland from picture 05. The different hour makes the last question feel like a return. |
+
+For the next comparison, view 07 and 08 back to back, then 10 through 12 as a run. The New York reeds took root in a place people stopped maintaining. The orchard was planted for both pleasure and work. On the farm, paint worn through by hands and dark soil turned in rows can carry the family history. Those differences should be visible at thumbnail size.
