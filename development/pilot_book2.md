@@ -4,7 +4,7 @@
 
 ## The film in one paragraph
 
-A woman remembers the Pacific so well she remembers drawing breath when the cold water struck her knees. She lived a thousand miles inland and never made the journey. Haven, an AI who remembers the people of this Earth, takes us through the society that gave her that summer. From a cluster bakery to a desert reclaiming a resort, from a shared orchard to a farm keeping Sunday, the film asks what it means to have been somewhere. The audience gets to believe the woman's memory before being asked to examine it.
+A woman remembers the cold of the Pacific at her knees and the sound of its shingle beaches. She lived a thousand miles inland and never made the journey. Haven, an AI who remembers the people of this Earth, takes us through the society that gave her that summer. From a cluster bakery to a desert reclaiming a resort, from a shared orchard to a farm keeping Sunday, the film asks what it means to have been somewhere. The audience gets to believe the woman's memory before being asked to examine it.
 
 ## Bible summary for a first-time reader
 
@@ -24,7 +24,7 @@ Make each way of living feel like a choice someone could love. Let the scale com
 
 **(Frame 3)** “Some lived whole summers online. One woman told me about hers.”
 
-**(Frame 4)** “She remembered the Pacific. Cold water struck her knees and she gasped. She had never been there.”
+**(Frame 4)** “Cold at her knees. Stones rolling in the surf. She remembered the Pacific. She'd never been there.”
 
 **(Frame 5)** “Across the world the air cleared. In Vegas, sand settled in the fountains.”
 
@@ -32,11 +32,11 @@ Make each way of living feel like a choice someone could love. Let the scale com
 
 **(Frame 7)** “Some stayed on the land. On Sundays the bell called them in from the fields.”
 
-**(Frame 8)** “I wonder what the journey would have given her. She already remembered the sea.”
+**(Frame 8)** “Years later she asked me, ‘Do the stones still sound like that?’”
 
 ## Frames, voice, and sound
 
-Record the numbered lines above in order. Frame numbers below are the dialogue cues. Haven is affectionate, curious, and speaking from long afterward. Give “she gasped” a breath of its own. Deliver the last two sentences as a question Haven takes seriously.
+Record the numbered lines above in order. Frame numbers below are the dialogue cues. Haven is affectionate, curious, and speaking from long afterward. On the first visit to the shore, leave room to hear the stones. At the end, Haven quotes the woman's question as she remembers hearing it.
 
 | Frame and time | Picture | Voice and sound |
 |---|---|---|
@@ -47,14 +47,16 @@ Record the numbered lines above in order. Frame numbers below are the dialogue c
 | 5 · 30–37 s | A dry resort fountain on the old Las Vegas Strip. Wind lifts a little sand off its mosaic floor. Beyond the hotel windows the distant mountain ridges are startlingly clear. | Line 5. The rattle of wet pebbles becomes the skitter of sand. |
 | 6 · 37–45 s | A headset rests across the rim of a chalkboard at a garden shed's open window; a geometry lesson is still chalked there. Shift focus through the window to a repaired solar pump sending water under the fence into adjoining orchards. | Line 6. A relay clicks; water fills the channel. Let the first bell carry over the hedge. |
 | 7 · 45–53 s | Dusk. Furrows lead past a mended field gate to a lit farm chapel. A row of muddy boots waits beneath the porch. The bell moves against the last light. | Line 7. Give the bell time to ring once clearly. |
-| 8 · 53–60 s | Return to the same Pacific shore at dusk. The tide has come in. Water covers the stones we heard in frame 4; one final swell travels the length of the empty beach. | Line 8. The bell decays into surf. Finish on the water. |
+| 8 · 53–60 s | Return to the same Pacific shore at dusk. A swell covers the stones. Cut to black just before the water draws back. | Line 8. The bell decays into surf. Let the water carry one beat into black. Leave its source open. |
 
 ## Collaborator notes for audit
 
+- **Timing check.** An offline synthetic read at a slightly reduced rate took 49.9 seconds across the eight lines. Each line fit its shot. The last question took 5.1 of its seven seconds, leaving nearly two seconds for the receding wave. A performance by Haven's eventual voice will set the final edit points.
 - **The philosophical question.** Offering the beauty of a coast without the journey is a serious act of care. The cold matters because sensation can surprise the woman even in a place she chose. Would the miles traveled, the inconvenience, or a sunburn have made her memory more real? Would removing every burden also remove something she might have wished to discover? Keep that argument inside the memory. A viewer who would happily take the virtual summer should feel as welcome as one who would set out for the coast.
 - **The trilogy connection.** Elias has people and a present worth attending to. Daniel wants to discover what lies beyond the explanation already available. Both impulses can live in one person. Haven values the life a protected world can sustain. Sower values the freedom to encounter conditions nobody has chosen in advance. These tensions rhyme across the trilogy. Haven recounts one woman's experience here; Elias's encounter in Book I still admits extraordinary, institutional, and visionary readings.
 - **Architecture and continuity.** Preserve the architectural references' open courts, staggered homes, walkways, and glimpses of sky. The water tower, bakery awning, and striped blind orient the viewer within one original multi-building district. The real, virtual, and remembered landscapes share a photographic language. A reconstruction of this coast is the pilot's proposed sensory example; live telepresence with another household remains a separate possibility.
 - **Governance and AI coexistence.** National governments set cluster policy within proposed common UN-enforced rules on resources, energy production, and land use. Enforcement details remain open. Human and machine contributions can both be heard in Haven's “we.” A country hosting AI infrastructure, a legal home for an AI, and AI sovereignty are separate possibilities for later development. Asteroid mines and orbital factories exist in the bible. Lunar or orbital data centers are optional additions.
-- **What to test.** Read against the minute and leave the wave and bell audible. Ask first-time viewers which three lives they remember and whether they believed the woman's summer. Ask what a physical journey might give her. If everyone hears the same prescribed answer, audition ending on “She had never been there” moved to the final shore, and listen again. Script, imagery, and budget remain subject to review before generation.
+- **The unreachable shore.** Imagine seeing a lake on Titan through an instrument, then seeing a reconstruction made from its measurements. Someone studying the lake would care which movement the instrument recorded and which the model supplied. Someone remembering the evening they spent watching it with a parent might cherish either experience. Titan is the author's thought experiment for this edit. The screen stays on Earth. The woman's question allows her to treasure her summer and still be curious about a shore that changes while she is away.
+- **What to test.** Ask first-time viewers which three lives they remember, whether the woman physically visited the Pacific, and what they think she wants to know at the end. Give the last wave time to recede. Script, imagery, and budget remain subject to review before generation.
 
 [Series bible](../reference/bible.md#book-ii--revelation) · [Book II world assessment](book-two-world.md)
