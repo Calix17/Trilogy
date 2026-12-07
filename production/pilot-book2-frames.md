@@ -1,6 +1,6 @@
-# The Clusters — 90-second memory cut
+# The Clusters — 90-second service cut
 
-This is the production sheet for the [buyer review cut and Haven’s complete narration](../development/pilot_book2.md). The 16 start frames are 1280 × 720 JPEGs in `build/grok-memory-cut/720p/`. The offline narrated preview is `build/pilot-animatic/the-clusters-memory-cut-90s.html`.
+This is the production sheet for the [buyer review cut and Haven’s complete narration](../development/pilot_book2.md). The 16 start frames are 1280 × 720 JPEGs in `build/grok-service-cut/720p/`. The offline narrated preview is `build/pilot-animatic/the-clusters-service-cut-90s.html`.
 
 ## Shot timing and motion
 
@@ -8,7 +8,7 @@ Use the matching JPEG as the first frame of each clip. The shareable ZIP uses th
 
 | Start image | In–out | Seconds | Motion prompt |
 |---|---|---:|---|
-| 01-tower-court.jpg | 0–5 | 5 | From the sheltered gallery, hold on rain falling through the open court into the garden below. |
+| 01-tower-court.jpg | 0–5 | 5 | A scuffed delivery robot rolls two closed meal tins past a stationary scrubber on its wall charger. Keep the garden in view. |
 | 02a-cluster-district.jpg | 5–10 | 5 | Ease toward the shared plant along the line of the enclosed service trunks. |
 | 02b-cluster-services.jpg | 10–15 | 5 | One lidded steel meal container advances toward the coral-lit pickup bay. |
 | 03-flat-night.jpg | 15–23 | 8 | From the foot of the bed, hold on rain tracking down the window beyond the violet bedside light. |
@@ -20,7 +20,7 @@ Use the matching JPEG as the first frame of each clip. The shareable ZIP uses th
 | 06c-vegas.jpg | 50–54 | 4 | Hold focus on the observatory between hotel roofs. A little sand moves along the rim. |
 | 06d-moon-base.jpg | 54–59 | 5 | The uncrewed rover follows the old wheel tracks toward the cargo depot, its single case strapped down. |
 | 06e-planetary-watch.jpg | 59–66 | 7 | Let Earth's blue limb drift below the hooded telescope in the fixed exterior camera view. |
-| 07-orchard.jpg | 66–73 | 7 | Water beads at the nearest drip emitter and falls onto the already damp soil beneath the tree. |
+| 07-orchard.jpg | 66–73 | 7 | The loaded pear cart rolls slowly out of the row. Keep the tablet and its earpiece still in the foreground. |
 | 08a-farm-tools.jpg | 73–77 | 4 | Ease a few inches closer to the replacement pin beside the hand file. |
 | 08b-farm-chapel.jpg | 77–81 | 4 | Hold the yard steady as the chapel bell swings once. |
 | 09-pacific-dusk.jpg | 81–90 | 9 | A twilight swell crosses the submerged stones at the foot of the lens. |
@@ -31,7 +31,7 @@ Prepend this direction to each still prompt. Make one full-bleed, photorealistic
 
 ### 01 · The rain court
 
-**Still prompt.** From midway up an open-air residential tower, look obliquely down past the end of a sheltered gallery. Repeating inward-facing balconies on rain-streaked concrete bend around a deep, open central lightwell. Rain falls all the way to a small patch of vegetables on the court floor. The planters are reused crates. A broom and a watering can stand beside them. Across the void, a few lit windows and plants on individual sills interrupt the repeated bays. Give the plants a pool of cool work light in the blue-grey dusk and the near railing close enough to touch. Use Ponte Tower as an architectural reference for the hollow core.
+**Still prompt.** Place a knee-high autonomous delivery trolley with a mismatched wheel guard and two steel dinner tins on the near gallery. Fit a separate scrubber, its brush and a low charging dock against the wall. Leave room to pass. From midway up an open-air residential tower, look obliquely down past the end of a sheltered gallery. Repeating inward-facing balconies on rain-streaked concrete bend around a deep, open central lightwell. Rain falls all the way to a small patch of vegetables on the court floor. The planters are reused crates. A broom and a watering can stand beside them. Across the void, a few lit windows and plants on individual sills interrupt the repeated bays. Give the plants a pool of cool work light in the blue-grey dusk and the near railing close enough to touch. Use Ponte Tower as an architectural reference for the hollow core.
 
 **Story purpose.** Over this enclosed view Haven says, “She remembered the Pacific. She’d never been there.” We have five seconds to wonder how someone could know the open sea. The garden bears the marks of the neighbors who tend it. Keep the residents anonymous.
 
@@ -103,7 +103,7 @@ Prepend this direction to each still prompt. Make one full-bleed, photorealistic
 
 ### 07 · One grower’s two jobs
 
-**Still prompt.** Stand at the open door of a working fruit orchard pump station. A basic matte plywood shelf holds a rugged hinged tablet with the finished geometry lesson still visible as a simple diagram. Its worn teaching headset hangs on a peg. Across the door jamb, the lid of a weatherproof controller carries a visible repair. A clear-bodied sediment filter and short shutoff handle are accessible beside the supply line. Follow the black drip laterals out to the first row of fruit trees. Frame one emitter low against damp soil. Use muted leaf green, dull galvanized steel, brown earth and one faded utility-blue handle. Let a field repair and the dust on the screen show a grower has just changed jobs.
+**Still prompt.** Stand at the open door of a working fruit orchard pump station. Clip a thin sealed tablet to the plywood above the shelf, the geometry diagram still on screen. Hang a thumb-sized open-ear teaching headset with a short boom on its charging peg. Frame a dusty segmented solar canopy overhead, one stripe wiped clean. A knee-high autonomous cart with a sensor bumper carries shallow crates of pears along old wheel ruts. Across the door jamb, the lid of a weatherproof controller carries a visible repair. A clear-bodied sediment filter and short shutoff handle are accessible beside the supply line. Follow the black drip laterals out to the first row of fruit trees. Frame one emitter low against damp soil. Use muted leaf green, dull galvanized steel, brown earth and one faded utility-blue handle. Let a field repair and the dust on the screen show a grower has just changed jobs.
 
 **Story purpose.** One person has spent the morning teaching at a distance and the afternoon tending a real crop. The teaching gear and working irrigation share a few feet of adapted space.
 

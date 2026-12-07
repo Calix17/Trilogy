@@ -8,7 +8,7 @@ A woman remembers the Pacific down to the rattle of its stones. She spent that s
 
 **(Frame 1)** “She remembered the Pacific. She’d never been there.”
 
-**(Frame 2)** “We called them clusters. Whole blocks shared one plant for water, power and cheap meals.”
+**(Frame 2)** “We called them clusters. Whole blocks shared water and power. Supper found its way to your door.”
 
 **(Frame 3)** “She spent that summer online, from a room barely wider than her bed.”
 
@@ -18,7 +18,7 @@ A woman remembers the Pacific down to the rattle of its stones. She spent that s
 
 **(Frame 6)** “Birches grew through the old bus lanes. Across the empty ferry slip, windows still lit up. When the air cleared, the mountains came back. Up at the Moon base, freight ran on time. We'd turned an asteroid aside. We thought we had time.”
 
-**(Frame 7)** “Some taught online in the morning and spent the afternoon getting water to the orchards.”
+**(Frame 7)** “Some taught online till noon. By dusk their carts were heavy with pears.”
 
 **(Frame 8)** “Some kept the old ways. They mended what they owned and walked to Sunday worship together.”
 
@@ -30,7 +30,7 @@ Record the numbered lines above in order. Letters indicate a picture cut within 
 
 | Frame and time | Picture | Voice and sound |
 |---|---|---|
-| 1 · 0–5 s | A gallery looks down into a hollow residential tower. Rain falls past row after row of windows. Under a work light, a few crates of plants, a watering can and a broom mark the patch of court somebody looks after. | Line 1. Begin with rain on a metal rail. Its echo puts us inside the tower while Haven speaks of the open sea. |
+| 1 · 0–5 s | A patched delivery robot carries two meal tins along a tower gallery. A floor scrubber takes a charge beside a flat door. Beyond the rail the tower opens into a deep court. Rain falls past row after row of windows. Under a work light, a few crates of plants, a watering can and a broom mark the patch of court somebody looks after. | Line 1. Begin with rain on a metal rail. Its echo puts us inside the tower while Haven speaks of the open sea. |
 | 2a · 5–10 s | From a wet tram platform, look across one shared plant to the ranks of flats around it. Enclosed service trunks span the court. A cobalt arrow points home. | Line 2 begins. Carry the rain out onto the platform. A trolley rolls in under cover. |
 | 2b · 10–15 s | At the pickup wall, pictures offer meals, trainers and towels. One coral-lit drawer holds a hot family dinner. Across the aisle, lidded containers pass the water filters on their way to the other blocks. | Line 2 continues over a drawer latch and the pumps. |
 | 3 · 15–23 s | Night in a one-bed flat. A violet lamp catches a paper boat on a homemade shelf. A neural band rests on the pillow. Devices charge by the foldaway desk. Through wet glass we see another lit window across the court. | Line 3. Rain gives way to the hiss of surf. |
@@ -42,7 +42,7 @@ Record the numbered lines above in order. Letters indicate a picture cut within 
 | 6c · 50–54 s | An empty fountain frames a view between the desert hotels. Far beyond them an observatory stands out on the clear ridge. Sand catches in the worn rim where visitors sat. | On “When the air cleared,” hear grains brush the dry basin. |
 | 6d · 54–59 s | Low sun at a small lunar base. An uncrewed freight cart with a single strapped case follows the wheel marks of earlier deliveries to a low service building. | On “Up at the Moon base,” let the sound of sand fall away. Give the crossing to Haven's voice. |
 | 6e · 59–66 s | From a camera outside an orbital observatory, we see its telescope against black space. Beneath it the thin blue edge of Earth stretches across the frame. The instrument keeps watch. | “We'd turned an asteroid aside. We thought we had time.” Hold the quiet through the last word. The orchard relay breaks it. |
-| 7 · 66–73 s | In a corrugated pump shed, a rugged computer on a plywood shelf still shows a geometry lesson. The teaching headset hangs beside it. At the door a patched controller feeds the irrigation system. A black drip line runs to the first pear tree, where a small patch of soil is dark. | Line 7. A relay clicks and a drop lands under the tree. Leaves brush the siding. A bell carries in from the next cut. |
+| 7 · 66–73 s | A sealed tablet holds the morning geometry lesson. The teacher has hung a tiny earpiece beside it. Below dusty solar panels, a field cart brings shallow crates of pears out of the row. | Line 7. A tyre presses into the dirt. The bell carries over the trees. |
 | 8a · 73–77 s | Silver daylight falls on an old iron handwheel. A modern probe clips to the irrigation valve. Someone has stitched a canvas sleeve to fit it. A hand file and a replacement pin rest beside it. | Line 8 begins. The pump winds down. |
 | 8b · 77–81 s | Look past a worn barn-red gate with new hinges to a limewashed chapel. Across the path, a solar array sits low against a well-kept barn roof. The bell swings over the worn approach to the church door. | Line 8 continues over the bell. Let it carry to the shore. |
 | 9 · 81–90 s | Return to the same Pacific shore at dusk. A swell covers the stones. Cut to black just before the water draws back. | Line 9. The bell decays into surf. Let the water carry one beat into black. Leave its source open. |
