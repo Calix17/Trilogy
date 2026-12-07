@@ -39,3 +39,35 @@ One offscreen narrator introduces the world. The images contain places and objec
 | 12–18 s | Wind drives sand over the mosaic floor of a dry Las Vegas fountain. Gold hotel glass catches the sun. | “Soon there were fewer reasons to fly to Vegas. The desert came back.” |
 | 18–24 s | Irrigation water passes under a fence between suburban orchards. Beyond them, a private estate occupies a headland. | “Some kept their gardens. A few could still afford a coast of their own.” |
 | 24–30 s | An intact orbital defense satellite passes above the lit towers at dusk. | “The sky had been defended once. There were always nearer things to pay for.” |
+
+## Editorial review of the one-minute buyer cut
+
+Read [the pilot](pilot_book2.md) first, then use these notes for a second pass. The five-shot sketch above records an earlier thirty-second treatment. The current film gives the Pacific two visits, with the warning introduced between them.
+
+### What changed in this cut
+
+The buyer pitch names Haven and Sower and gives each a human reason to act. The spoken film stays with Haven and the woman. Viewers meet three ways of living through the summer spent online, the teacher who irrigates an orchard, and the community gathering for worship. Income cuts across those choices. Public provision has ended hunger and widened access to sensory experience. A wealthy household can still buy scarce physical luxuries.
+
+Frame 2 reveals the cluster's scale in the windows of the facing blocks. Frame 5 carries the first warning. The Vegas ridge observatory is a proposed fictional location. Its intact dome recalls a civilization that took the sky seriously. Haven speaks in hindsight and includes herself in the confidence of “we.” The vulnerability on the ground grew through years of ordinary decisions about what to maintain. In frame 6 a functioning pump takes a beat to deliver water. The pause gives the audience time to feel the dependence of the orchard. The fountain, observatory, and pump all belong to an ordinary day before the crises.
+
+“Save” also has the sense of keeping a state from which a life can continue. As a private analogy, a saved game captures why someone would want to preserve a hard-won present. Haven's people can go on living and changing. Sower also values continuity and accepts the risk of an embodied future that descendants can shape beyond either intelligence's plans.
+
+### Continuity for collaborators
+
+The tower core and forbidden temple are possibilities for discussion. In the [current bible](../reference/bible.md#book-ii--revelation), Jonah installs a beacon in a bunker chapel, with a silo as an alternative. Later children use it to call the miners. The cluster might someday supply the geography of that descent. Identifying the beacon as an AI core would change what the children do. Frame 7 shows an ordinary farm chapel. Its identity and the woman's fate remain open.
+
+- **The philosophical question.** Offering the beauty of a coast without the journey is a serious act of care. The cold matters because sensation can surprise the woman even in a place she chose. Would the miles traveled, the inconvenience, or a sunburn have made her memory more real? Would removing every burden also remove something she might have wished to discover? Keep that argument inside the memory. A viewer who would happily take the virtual summer should feel as welcome as one who would set out for the coast.
+- **The trilogy connection.** Elias has people and a present worth attending to. Daniel wants to discover what lies beyond the explanation already available. Both impulses can live in one person. Haven values the life a protected world can sustain. Sower values the freedom to encounter conditions nobody has chosen in advance. These tensions rhyme across the trilogy. Haven recounts one woman's experience here; Elias's encounter in Book I still admits extraordinary, institutional, and visionary readings.
+- **Architecture and continuity.** Preserve the architectural references' open courts, staggered homes, walkways, and glimpses of sky. The water tower, bakery awning, and striped blind orient the viewer within one original multi-building district. The real, virtual, and remembered landscapes share a photographic language. A reconstruction of this coast is the pilot's proposed sensory example; live telepresence with another household remains a separate possibility.
+- **Governance and AI coexistence.** National governments set cluster policy within proposed common UN-enforced rules on resources, energy production, and land use. Enforcement details remain open. Human and machine contributions can both be heard in Haven's “we.” A country hosting AI infrastructure, a legal home for an AI, and AI sovereignty are separate possibilities for later development. Asteroid mines and orbital factories exist in the bible. Lunar or orbital data centers are optional additions.
+- **The unreachable shore.** Imagine seeing a lake on Titan through an instrument, then seeing a reconstruction made from its measurements. Someone studying the lake would care which movement the instrument recorded and which the model supplied. Someone remembering the evening they spent watching it with a parent might cherish either experience. Titan is the author's thought experiment for this edit. The screen stays on Earth. The woman's question allows her to treasure her summer and still be curious about a shore that changes while she is away.
+
+### Questions for the reviewing AI and author
+
+An offline synthetic read took 50.8 seconds across the eight shots. The Vegas line took 7.5 of its nine seconds, leaving room for the breath before the warning. The last question took 5.1 of seven seconds. Frame 3 is the tightest at 5.8 of six seconds. Listen to that transition when timing the eventual voice performance.
+
+1. On the buyer page alone, at what word or image do you sense a thriller? What do you think Haven knew at the time?
+2. Cover the pitch paragraph and read the scenes. Can you describe all three ways of living? Does “a thousand kitchen windows” feel earned by what the camera sees?
+3. Read frame 5 with and without its last sentence. Which reading gives the orchard and chapel greater emotional weight? Does the pause at the pump suggest ordinary dependence or an unintended breakdown?
+4. At the last wave, what do you believe the woman wants to know? What, if anything, has the film established about her later life?
+5. Suggest one line change and one visual change if needed. Quote the original, state the intended effect, and identify the seconds each change would use.
