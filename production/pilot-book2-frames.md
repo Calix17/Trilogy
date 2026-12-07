@@ -59,3 +59,13 @@ There are 13 pictures in the 75-second cut. The local gallery at `build/grok-pal
 | 13 | 9 | Pacific at dusk | Ink-blue swell, mauve sky, a narrow peach horizon | Keep the headland from picture 05. The different hour makes the last question feel like a return. |
 
 For the next comparison, view 07 and 08 back to back, then 10 through 12 as a run. The New York reeds took root in a place people stopped maintaining. The orchard was planted for both pleasure and work. On the farm, paint worn through by hands and dark soil turned in rows can carry the family history. Those differences should be visible at thumbnail size.
+
+### Pending picture — a recognizable city reclaimed by nature
+
+The cut shows one retired New York ferry slip beside a working skyline and a dry resort in Vegas. A wider view where natural regrowth has taken over a familiar city street is still missing. The series bible gives the recovery a cause. As people moved into virtual life, streets received less upkeep. [Book II world passage](../reference/bible.md#book-ii--revelation)
+
+**London is a proposed location.** Look across a former traffic lane at Parliament Square toward Elizabeth Tower. Its four-faced clock and the adjoining Gothic roofline establish London before Haven speaks. In the foreground, a faded lane arrow disappears into waist-high grass. Birches have rooted along a split in the asphalt, and willowherb flowers catch the light at kerb height. Leave a strip of old road visible all the way to the junction so the viewer can trace the route someone once took. Wind in the seed heads carries through the silence where a bus should pass. The tower and its setting can be checked against the [Greater London Authority's Parliament Square view](https://www.london.gov.uk/media/37661/download?attachment=#page=6).
+
+Let deep nettle green cover much of the frame, with dusty rose willowherb and pale seed heads against warm, weathered stone. The irregular growth has a different history from the straight rows and enamel-blue gate at the Pragmatist orchard. At 720p, test the silent image for two answers within two seconds. Can a viewer name London and point to what used to be a road?
+
+**Edit decision still open.** One option at 75 seconds is to audition London at 44–48 seconds in place of the ferry slip. Haven's first sentence in cue 6 could be “Birches grew in London's bus lanes.” Vegas and the warning would follow. Keeping all three places would need time for another shot. The London image and alternate voice cue are pending.
