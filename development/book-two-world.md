@@ -54,7 +54,7 @@ One offscreen narrator introduces the world. The images contain places and objec
 | 18–24 s | Irrigation water passes under a fence between suburban orchards. Beyond them, a private estate occupies a headland. | “Some kept their gardens. A few could still afford a coast of their own.” |
 | 24–30 s | An intact orbital defense satellite passes above the lit towers at dusk. | “The sky had been defended once. There were always nearer things to pay for.” |
 
-## Editorial review of the one-minute buyer cut
+## Editorial review of the earlier one-minute buyer cut
 
 Read [the pilot](pilot_book2.md) first, then use these notes for a second pass. The five-shot sketch above records an earlier thirty-second treatment. The current film gives the Pacific two visits, with the warning introduced between them.
 
@@ -86,7 +86,7 @@ An offline synthetic read took 51.2 seconds across the eight shots. The Vegas li
 4. At the last wave, what do you believe the woman wants to know? What, if anything, has the film established about her later life?
 5. Suggest one line change and one visual change if needed. Quote the original, state the intended effect, and identify the seconds each change would use.
 
-### Midpoint voice audition
+### Midpoint voice audition for the one-minute cut
 
 Both takes begin “Across the world the air cleared. We could see farther than ever.” The picture holds steady on the ridge. The sand is heard. The open slit of the dome should be readable from the first frame.
 
@@ -96,3 +96,9 @@ Both takes begin “Across the world the air cleared. We could see farther than 
 | B · alternate | “There were always nearer things to pay for.” | 8.42 s of 9 s | “Farther” and “nearer” turn a view of the sky into a choice about resources. Listen for whether it sounds like a memory or a verdict. |
 
 These are local scratch readings with the same synthetic voice and rate. The equal setup makes the last sentence the only variable. The eventual performance may change the preferred take.
+
+## The coast as a measure of wealth — 75-second buyer cut
+
+The woman's linked summer, the teacher tending an orchard, and the community walking in from the fields express three relationships to virtual life. Income cuts across all three. Frame 5 makes wealth observable on screen: one household owns the land and steps that reach the Pacific and can commission a private virtual ocean with tides of its choosing. That privileged household is distinct from the woman in the cluster. Her memory has the same emotional weight after we see what money can buy.
+
+For a blind screening, withhold the pitch paragraph. Ask what drew people to the clusters, what the woman could experience from her room, and which two things the wealthy family could afford. Ask which details made the second ocean feel private. The estate, its placement, and the longer running time are review proposals. The previous one-minute timing and A/B notes above document the earlier cut.
