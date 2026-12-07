@@ -48,7 +48,7 @@ Read [the pilot](pilot_book2.md) first, then use these notes for a second pass. 
 
 The buyer pitch names Haven and Sower and gives each a human reason to act. The spoken film stays with Haven and the woman. Viewers meet three ways of living through the summer spent online, the teacher who irrigates an orchard, and the community gathering for worship. Income cuts across those choices. Public provision has ended hunger and widened access to sensory experience. A wealthy household can still buy scarce physical luxuries.
 
-Frame 2 reveals the cluster's scale in the windows of the facing blocks. Frame 5 carries the first warning. The Vegas ridge observatory is a proposed fictional location. Its intact dome recalls a civilization that took the sky seriously. Haven speaks in hindsight and includes herself in the confidence of “we.” The vulnerability on the ground grew through years of ordinary decisions about what to maintain. In frame 6 a functioning pump takes a beat to deliver water. The pause gives the audience time to feel the dependence of the orchard. The fountain, observatory, and pump all belong to an ordinary day before the crises.
+Frame 2 reveals the cluster's scale in the windows of the facing blocks. Frame 5 carries the first warning. The Vegas ridge observatory is a proposed fictional location. Its intact dome recalls a civilization that took the sky seriously. Haven speaks in hindsight and includes herself in the confidence of “we.” The vulnerability on the ground grew through years of ordinary decisions about what to maintain. In frame 6 water responds to the relay click within half a second. The pause gives the audience time to feel the dependence of the orchard. The fountain, observatory, and pump all belong to an ordinary day before the crises.
 
 “Save” also has the sense of keeping a state from which a life can continue. As a private analogy, a saved game captures why someone would want to preserve a hard-won present. Haven's people can go on living and changing. Sower also values continuity and accepts the risk of an embodied future that descendants can shape beyond either intelligence's plans.
 
@@ -64,10 +64,21 @@ The tower core and forbidden temple are possibilities for discussion. In the [cu
 
 ### Questions for the reviewing AI and author
 
-An offline synthetic read took 50.8 seconds across the eight shots. The Vegas line took 7.5 of its nine seconds, leaving room for the breath before the warning. The last question took 5.1 of seven seconds. Frame 3 is the tightest at 5.8 of six seconds. Listen to that transition when timing the eventual voice performance.
+An offline synthetic read took 50.8 seconds across the eight shots. The Vegas line took 7.5 of its nine seconds, leaving room for the breath before the warning. The last question took 5.1 of seven seconds. Frame 3 now has seven seconds for its 5.8-second line, leaving time for surf to enter before the reveal. Its extra second comes from the bus shelter (4.4 seconds of speech in five). The cluster reveal still gets eight seconds and the Pacific gets ten for a 9.3-second read.
 
 1. On the buyer page alone, at what word or image do you sense a thriller? What do you think Haven knew at the time?
 2. Cover the pitch paragraph and read the scenes. Can you describe all three ways of living? Does “a thousand kitchen windows” feel earned by what the camera sees?
-3. Read frame 5 with and without its last sentence. Which reading gives the orchard and chapel greater emotional weight? Does the pause at the pump suggest ordinary dependence or an unintended breakdown?
+3. Audition both midpoint lines below against the observatory. What danger does each suggest, and how does it change the next image of the orchard? Does the pause at the pump suggest ordinary dependence or an unintended breakdown?
 4. At the last wave, what do you believe the woman wants to know? What, if anything, has the film established about her later life?
 5. Suggest one line change and one visual change if needed. Quote the original, state the intended effect, and identify the seconds each change would use.
+
+### Midpoint voice audition
+
+Both takes begin “Across the world the air cleared. We could see farther than ever.” The picture holds steady on the ridge. The sand is heard. The open slit of the dome should be readable from the first frame.
+
+| Take | Final sentence | Full line at the same voice and pace | Editorial effect to test |
+|---|---|---|---|
+| A · current buyer cut | “We thought we had time.” | 7.50 s of 9 s | Haven includes herself. The remaining 1.50 s gives the realization a breath before the orchard. |
+| B · alternate | “There were always nearer things to pay for.” | 8.42 s of 9 s | “Farther” and “nearer” turn a view of the sky into a choice about resources. Listen for whether it sounds like a memory or a verdict. |
+
+These are local scratch readings with the same synthetic voice and rate. The equal setup makes the last sentence the only variable. The eventual performance may change the preferred take.
