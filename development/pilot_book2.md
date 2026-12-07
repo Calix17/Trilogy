@@ -1,74 +1,60 @@
 # Book II pilot — The Clusters
 
-**Editorial status — proposal for audit.** This is a paper edit for a one-minute Higgsfield film. Each numbered frame describes one moving shot. The numbered lines form the complete voice-over. Casting is limited to one offscreen narrator.
+**Buyer and collaborator review draft · 60 seconds · proposed narrator: Haven.** Eight moving shots, one offscreen voice. All human presence is conveyed through use, wear, work, and sound.
 
-## Summary for the reviewer
+## The film in one paragraph
 
-Book II takes place on a future Earth where automation has made basic goods abundant. Over a generation, most people have moved to **clusters**. In everyday speech, a cluster is a place where housing, production, resource distribution, and services operate together. “Town” and “city” are the words people still use for the older settlements. Some of those places are thinning out, some are deserted, and some have found a way to carry on.
+A woman remembers the Pacific so well she remembers drawing breath when the cold water struck her knees. She lived a thousand miles inland and never made the journey. Haven, an AI who remembers the people of this Earth, takes us through the society that gave her that summer. From a cluster bakery to a desert reclaiming a resort, from a shared orchard to a farm keeping Sunday, the film asks what it means to have been somewhere. The audience gets to believe the woman's memory before being asked to examine it.
 
-In the proposed layout, a cluster is a walkable district. Several residential buildings share a power station, water treatment and storage, workshops, food production, freight deliveries, and everyday services. A resident can collect bread, visit a clinic, or see a neighbor a few buildings away on foot. Farms and resource sites still supply the district from farther afield.
+## Bible summary for a first-time reader
 
-### What a cluster looks like from home
+Over a generation, automation and public provision have ended hunger. Countries have concentrated housing, production, water, energy, care, and computing in **clusters**. Each cluster is a walkable district of neighboring buildings. Material consumption and passenger travel have fallen, and pollution has declined worldwide. Older cities have different fates. Some still run a bus service; others have lost the reason people once traveled there. Freight, farming, power, and repair sustain all three ways of life.
 
-The author's architectural references show several ways to make a shared interior feel as large as an urban square. The Ponte City images give a view straight up past many floors to open sky. The Noisy-le-Grand image shows a broad court enclosed by housing. The other views show how staggered homes, recessed balconies, and walkways across a light well can give individual doors an address within a building of enormous size.
+**Virtualists** spend much of their time in connected worlds where an ordinary household can afford experiences once reserved for the wealthy. **Pragmatists** move between online life and physical work, sometimes within a single morning. **Realists** give priority to embodied life. Among them, the Faithful preserve particular religious practices and refuse simulation. Others simply prefer living and working alongside their neighbors. Wealth cuts across these choices. A private estate, access to an actual stretch of coast, and premium sensory immersion all command a price.
 
-For this pilot, one residential building has two stepped wings and an open court. A footbridge joins the landings above a bakery with a yellow awning. Look out through the open end and the bakery path continues across a planted square to the front doors of two other residential buildings. Each has a distinct roofline and its own court. All three draw water from the same storage tower. Grain deliveries reach the mill on the freight side of the square. This arrangement is one possible design for the audit.
+## Objective
 
-**Optional later concept — virtual presence.** Someone in one cluster could visit a relative in another through a live view of the relative's home. As the visitor leans around the kitchen doorway, the view could be rendered in real time from that new position. A spatial image of the visitor could give the host someone to turn toward. The form of that image, including a possible holographic representation, is open. The pilot's Pacific sequence illustrates sensory immersion; a live visit could have its own scene later.
+Make each way of living feel like a choice someone could love. Let the scale come from changes a viewer can see and hear: an entire district waking over a bakery, the Pacific arriving inside a small flat, mountains visible beyond a silent resort. Close on what these people have made of the world and a question a viewer can carry into the trilogy.
 
-## Bible summary
-
-Hunger has ended. Land, privacy, physical luxuries, and the best private virtual experiences still carry a price. At lower incomes a modest apartment and a publicly supported connection make experiences once reserved for the rich accessible. Virtualists spend much of their lives online. Pragmatists combine online and physical life. Some Realists maintain farms and workshops in old neighborhoods. Among those who hold to older ways, the Faithful refuse simulation on religious grounds. Others simply love the work or want to live among people who are physically present. Income, faith, and time spent online vary independently.
-
-Earth's virtual worlds still depend on living bodies, electricity, care, and material production. The world assessment proposes a range from ordinary audiovisual access to partial neural sensation and costly deep immersion. Later, a fault on an illicit server harms users. A separate solar storm harms some connected users and damages planetary defense while an asteroid is approaching. Those events give the reviewer context for the society's dependence on its infrastructure. The film takes place on an ordinary day before the crises.
-
-The series bible calls the existing outline episode “Three Cities.” This draft uses the author's newer settlement vocabulary in the film. A change to the chapter title is a separate editorial decision. [Book II bible](../reference/bible.md#book-ii--revelation) · [World assessment and earlier thirty-second sketch](book-two-world.md)
-
-## Objective and running time
-
-Let a first-time viewer understand why people moved, feel the loss of the public places they left, and see why someone might choose to stay. The cluster should offer a life worth choosing. The farm should look like a place where someone could build a future.
-
-**Recommend 60 seconds.** The apartment and its virtual shore need two distinct images. So do a declining city where life goes on and a district that has emptied entirely. A thirty-second teaser could keep the cluster, the shore, and one farm at dusk, but would give little time to distinguish those places or register what has been lost. Read the narration as a recollection, allowing the last sound of each place to carry across the cut. The pauses count toward the minute.
-
-## Complete narration
+## Complete narration — Haven
 
 **(Frame 1)** “Once, the smell of bread meant the first bus was due.”
 
-**(Frame 2)** “Then we built the clusters. The mill, the bakery, the flats upstairs. A loaf barely had to travel.”
+**(Frame 2)** “Then we built the clusters. The mill, the bakery, a thousand kitchen windows.”
 
-**(Frame 3)** “Rent was low. Even the smallest flat came with a connection.”
+**(Frame 3)** “Some lived whole summers online. One woman told me about hers.”
 
-**(Frame 4)** “My mother saw the Pacific that way. She could feel the water around her ankles.”
+**(Frame 4)** “She remembered the Pacific. Cold water struck her knees and she gasped. She had never been there.”
 
-**(Frame 5)** “We still called the old places cities. In some, you could still catch a bus home.”
+**(Frame 5)** “Across the world the air cleared. In Vegas, sand settled in the fountains.”
 
-**(Frame 6)** “In Vegas, sand settled in the fountains.”
+**(Frame 6)** “Some taught online in the morning and spent the afternoon getting water to the orchards.”
 
-**(Frame 7)** “Some stayed to grow things. By spring, one pump watered six back gardens.”
+**(Frame 7)** “Some stayed on the land. On Sundays the bell called them in from the fields.”
 
-**(Frame 8)** “On some farms, Sunday still belonged to worship. The bell carried across the fields.”
+**(Frame 8)** “I wonder what the journey would have given her. She already remembered the sea.”
 
-## Frames, dialogue, and sound
+## Frames, voice, and sound
 
-The narrator's mother is a proposed remembered detail. Her face and body never appear. Shoot at human eye level where possible. Use wear, maintenance, and sound to suggest the people just outside the frame. Each spoken line below is the recording line for its shot.
+Record the numbered lines above in order. Frame numbers below are the dialogue cues. Haven is affectionate, curious, and speaking from long afterward. Give “she gasped” a breath of its own. Deliver the last two sentences as a question Haven takes seriously.
 
-| Frame and time | Image and idea | Narration | Sound and transition |
-|---|---|---|---|
-| 1 · 0–8 s | Dawn in an old town. From a worn bus shelter, look across a narrow street at a bakery. A little steam clouds its window. The shelter glass still bears the arc left by years of wiping condensation away to see the bus. Begin with a recognizable memory. | “Once, the smell of bread meant the first bus was due.” | A far-off engine and the rattle of a baking tray. Carry the rattle forward. |
-| 2 · 8–18 s | Start on the flour conveyor entering the bakery under its yellow awning. Ease back beneath the footbridge until the court opens onto the square. Across it, two neighboring residential buildings stand in morning light, a shared water tower in the gap between their roofs. A striped blind taps overhead. | “Then we built the clusters. The mill, the bakery, the flats upstairs. A loaf barely had to travel.” | Conveyor rollers echo off the court walls. The blind taps twice. |
-| 3 · 18–24 s | Reverse the view from behind that striped blind. Through a modest flat's open window, the bridge crosses below us and the bakery awning is a small yellow patch several floors down. Shift focus to a neural earpiece on a folded cloth beside an empty reclining chair. The earpiece design is provisional. | “Rent was low. Even the smallest flat came with a connection.” | The same tap, now close. Introduce surf just before the cut. |
-| 4 · 24–32 s | Water slides across dark Pacific sand and fills two shallow footprints. Keep the camera at ankle height. The cut and the spoken memory locate us inside an experience available from that flat. Its beauty should make the move to the clusters understandable. | “My mother saw the Pacific that way. She could feel the water around her ankles.” | Let one wave run out naturally. |
-| 5 · 32–40 s | An old city street. Several shopfronts are shuttered. A single bus rounds the corner past an open grocer with fruit crates under its awning. Keep the windows reflective and the people offscreen. Someone can still go home this way. | “We still called the old places cities. In some, you could still catch a bus home.” | Tires on wet pavement. Leave a brief gap when the bus passes. |
-| 6 · 40–45 s | A drained fountain on the Las Vegas Strip. Sand has gathered around a brass nozzle. The recognizable curve of a hotel façade survives in the background. This district has lost the crowds that once paid for it. | “In Vegas, sand settled in the fountains.” | Dry grains skitter on tile. Cut on the shape of the nozzle to a working water outlet. |
-| 7 · 45–52 s | In a former suburb, irrigation water passes through a neatly cut opening in an old boundary wall. Beyond it, shared fruit trees run across successive back gardens. A repaired solar pump feeds the channel. Solarpunk hope comes from something neighbors built and keep working. | “Some stayed to grow things. By spring, one pump watered six back gardens.” | A low pump hum and running water. Let birds carry us into open country. |
-| 8 · 52–60 s | At dusk, look across tilled rows toward a small farm chapel. A mended gate, seed trays under glass, and last year's high-water mark on a post suggest several seasons of work. The chapel bell swings above the fields. End on a living custom and the land that carries the sound. | “On some farms, Sunday still belonged to worship. The bell carried across the fields.” | Bring the first bell in after “worship.” Hold its decay into black. |
+| Frame and time | Picture | Voice and sound |
+|---|---|---|
+| 1 · 0–6 s | Dawn at a bus shelter in an old town. Through an arc wiped in the misted glass, we can see steam gathering on a bakery window across the street. | Line 1. A distant bus engine and the shake of a baking tray. |
+| 2 · 6–14 s | Begin at the cluster bakery's yellow awning, where an enclosed flour conveyor enters from the mill. Ease back beneath a footbridge. The court opens onto a planted square, two neighboring residential buildings, and the water tower they share. Daylight reaches the upper kitchens first. | Line 2. The tray rattle carries across the cut. A striped blind taps above the square. |
+| 3 · 14–20 s | Behind that blind, a linked reclining chair faces the window of a small flat. The awning is a fleck of yellow several floors down. A worn hollow in the headrest gives the chair an owner. | Line 3. The blind taps close by. Surf rises under the last words. |
+| 4 · 20–30 s | At knee height, a cold Pacific wave lifts toward the lens. Low sun makes the ridge transparent for a moment. Let the water break and run back across the stones before the cut. | Line 4. The pebbles roll in the backwash. Keep the shore utterly convincing through the revelation. |
+| 5 · 30–37 s | A dry resort fountain on the old Las Vegas Strip. Wind lifts a little sand off its mosaic floor. Beyond the hotel windows the distant mountain ridges are startlingly clear. | Line 5. The rattle of wet pebbles becomes the skitter of sand. |
+| 6 · 37–45 s | A headset rests across the rim of a chalkboard at a garden shed's open window; a geometry lesson is still chalked there. Shift focus through the window to a repaired solar pump sending water under the fence into adjoining orchards. | Line 6. A relay clicks; water fills the channel. Let the first bell carry over the hedge. |
+| 7 · 45–53 s | Dusk. Furrows lead past a mended field gate to a lit farm chapel. A row of muddy boots waits beneath the porch. The bell moves against the last light. | Line 7. Give the bell time to ring once clearly. |
+| 8 · 53–60 s | Return to the same Pacific shore at dusk. The tide has come in. Water covers the stones we heard in frame 4; one final swell travels the length of the empty beach. | Line 8. The bell decays into surf. Finish on the water. |
 
-## Questions for the audit
+## Collaborator notes for audit
 
-1. From frames 1–3 alone, can a first-time viewer tell where one residential building ends and how the wider cluster works? Does the shared water tower help the square read as one district?
-2. Does the Pacific memory communicate access to sensory immersion without implying every subsidized link offers every sensation? Is the unnamed narrator's family memory worth keeping?
-3. Can a viewer distinguish a declining city, an abandoned district, a cooperative suburb, and a working faith community? Does the last shot convey a freely chosen way of life?
-4. Read the lines aloud against the timecodes. Which shot needs more silence? If the release must run thirty seconds, identify one complete idea for the shorter cut and the frames it can lose.
-5. Does omitting the private estates and orbital defenses keep this introduction clear, or does one deserve screen time here? Recommend any substitution with its cost in seconds.
+- **The philosophical question.** Offering the beauty of a coast without the journey is a serious act of care. The cold matters because sensation can surprise the woman even in a place she chose. Would the miles traveled, the inconvenience, or a sunburn have made her memory more real? Would removing every burden also remove something she might have wished to discover? Keep that argument inside the memory. A viewer who would happily take the virtual summer should feel as welcome as one who would set out for the coast.
+- **The trilogy connection.** Elias has people and a present worth attending to. Daniel wants to discover what lies beyond the explanation already available. Both impulses can live in one person. Haven values the life a protected world can sustain. Sower values the freedom to encounter conditions nobody has chosen in advance. These tensions rhyme across the trilogy. Haven recounts one woman's experience here; Elias's encounter in Book I still admits extraordinary, institutional, and visionary readings.
+- **Architecture and continuity.** Preserve the architectural references' open courts, staggered homes, walkways, and glimpses of sky. The water tower, bakery awning, and striped blind orient the viewer within one original multi-building district. The real, virtual, and remembered landscapes share a photographic language. A reconstruction of this coast is the pilot's proposed sensory example; live telepresence with another household remains a separate possibility.
+- **Governance and AI coexistence.** National governments set cluster policy within proposed common UN-enforced rules on resources, energy production, and land use. Enforcement details remain open. Human and machine contributions can both be heard in Haven's “we.” A country hosting AI infrastructure, a legal home for an AI, and AI sovereignty are separate possibilities for later development. Asteroid mines and orbital factories exist in the bible. Lunar or orbital data centers are optional additions.
+- **What to test.** Read against the minute and leave the wave and bell audible. Ask first-time viewers which three lives they remember and whether they believed the woman's summer. Ask what a physical journey might give her. If everyone hears the same prescribed answer, audition ending on “She had never been there” moved to the final shore, and listen again. Script, imagery, and budget remain subject to review before generation.
 
-The requested review is editorial. Approval of wording, imagery, timing, and any generation budget comes after the audit.
+[Series bible](../reference/bible.md#book-ii--revelation) · [Book II world assessment](book-two-world.md)
