@@ -114,11 +114,11 @@ Prepend this direction to each still prompt. Make one full-bleed, photorealistic
 
 ![The freight run review frame](pilot-book2-images/06d-moon-base.jpg)
 
-**Still prompt.** From wheel height on grey lunar regolith, frame a low cargo module with a loading door. A small uncrewed freight rover carries one strapped case under an ochre cover. Tracks from earlier deliveries curve toward the same door. Hard sunlight picks out tread and dust beneath a black sky. Make the case and its destination legible at the first glance.
+**Still prompt.** Look down from a lunar ridge. A small freight rover carries its ochre case along worn tracks. At left, raise a broad solar wing on trusses and park a cleaning carriage across the panels. At center, set a recessed freight dock into a bank of regolith. Line the roof with thermal radiators. A folded unloading arm waits beside the dock. At right, frame a four-legged cargo lander on its own circular landing and departure pad. Raking sunlight casts long shadows under a black sky.
 
-**Image-to-video prompt.** Fix the camera beside the lunar wheel tracks. The rover drives one vehicle length toward the loading door. Its case stays strapped down. End as its front wheels enter the shadow of the depot.
+**Image-to-video prompt.** Hold the wide ridge view for five seconds. The rover follows the curve of the tracks toward the receiving dock, its ochre case catching the sun. Keep the lander parked and the cleaning carriage still. Finish wide with the rover partway to the dock.
 
-**Story purpose.** The roads on Earth have emptied in places. Freight has made a familiar route on the Moon. This fictional depot extends the world’s established off-world industry. [Book II industrial setting](../reference/bible.md#rules-of-the-world-for-the-writer-not-the-reader)
+**Story purpose.** The roads on Earth have emptied in places. Freight has made a familiar route on the Moon. The radiator bank leaves room for a possible computing wing. Its purpose remains open for the book. [Book II industrial setting](../reference/bible.md#rules-of-the-world-for-the-writer-not-the-reader)
 
 ### 06e · The watch above Earth · 59–66 s (7 s)
 
