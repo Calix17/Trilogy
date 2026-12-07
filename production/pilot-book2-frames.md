@@ -69,3 +69,18 @@ The cut shows one retired New York ferry slip beside a working skyline and a dry
 Let deep nettle green cover much of the frame, with dusty rose willowherb and pale seed heads against warm, weathered stone. The irregular growth has a different history from the straight rows and enamel-blue gate at the Pragmatist orchard. At 720p, test the silent image for two answers within two seconds. Can a viewer name London and point to what used to be a road?
 
 **Edit decision still open.** One option at 75 seconds is to audition London at 44–48 seconds in place of the ferry slip. Haven's first sentence in cue 6 could be “Birches grew in London's bus lanes.” Vegas and the warning would follow. Keeping all three places would need time for another shot. The London image and alternate voice cue are pending.
+
+### Future technology — midpoint options for review
+
+With the sound off, the pickup floor can pass for an automated retail counter and the neural band for headphones. Give the future an action at two scales. Early on, a fresh dinner travels on its own from the bakery line into the illuminated pickup drawer. Hold the later cut from the band on the pillow to cold water at knee height. At the midpoint, show what an entire civilization once built to keep that ordinary life possible.
+
+**Recommended 75-second test.** Try two pictures in the existing nine seconds of cue 6. They would replace the New York and Vegas views in this test. Dubai, the private Pacific estate, the bedroom and both visits to the woman's shore keep their existing time.
+
+| Time | Picture and color | Haven |
+|---|---|---|
+| 44–48 s | The clock above the disused road at Parliament Square. Green birches grow where the buses ran. Let seed heads move across a worn lane arrow. | “Birches grew in London's bus lanes.” |
+| 48–53 s | From a camera on the outside of an intact planetary-defense station, look past its sun-bleached instrument housing. A second matching platform turns slowly against the thin blue edge of Earth. Hard sunlight, black shadow, one blue curve. Give the last word to the sight of the planet. | “We'd turned an asteroid aside. We thought we had time.” |
+
+The earlier successful interception explains the public's confidence. The new station design and camera position are production proposals. The image shows an ordinary watch. A storm, an impact or a warning screen would place the viewer later in the story. If the Vegas observatory is essential too, give it four seconds between London and orbit as a 79-second alternative. A cut from the dome on the ridge to the station above it connects the two views without an extra spoken line. With the preview voice at its current pace, the two lines run 3.14 and 4.92 seconds. Begin the second line about half a second before the cut to orbit, so the final word has room to settle. [Earlier success in the synopsis](../reference/synopsis.md)
+
+**Optional Lunar depot.** In a longer treatment, use a low service shed on grey regolith. An autonomous freight cart brings a replacement part home along its own older wheel tracks. Bleached soil, black sky and a single ochre dust cover distinguish the surface from blue-rimmed Earth orbit. This would introduce routine off-world work. The bible establishes autonomous asteroid mines and orbital factories. A depot on the Moon would add a new location, and housing a human population there would introduce a further story question about who could leave Earth. An uncrewed orbital factory handling a long piece of unfinished hull could carry the same industrial idea using an established location. [Series bible, construction priority and AI limits](../reference/bible.md#rules-of-the-world-for-the-writer-not-the-reader)
