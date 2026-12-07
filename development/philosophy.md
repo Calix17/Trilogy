@@ -51,6 +51,22 @@ The seeking/caring question is a possible cover line. Its final use and location
 
 > How much of our life do we spend seeking what might exist, and how much caring for what already does?
 
+### Abundance and the shared sunset — wording for review
+
+Author's proposed key phrase, with spelling and punctuation normalized:
+
+> “When everything that used to be expensive became cheap, we remembered what was truly irreplaceable.”
+
+Possible shorter reading for Haven:
+
+> “When the things we used to dream of became cheap, we remembered who we wanted beside us.”
+
+Possible personal line for someone remembering a shared sunset:
+
+> “I can watch that sunset whenever I like. I still turn to see your face.”
+
+In Book II a person of modest means can afford a view once available only to someone who could pay for the journey. Two people can meet at that virtual shore and give each other their full attention. A saved sunset can bring back the light and sound. The gesture of turning toward a particular person gives this evening its place in a life. “Remembered” also leaves room for nostalgia: people in our own time already know this feeling. Speaker, scene, and final wording are open.
+
 ### Other previously favored notebook questions
 
 Keep these available rather than silently discarding them:
